@@ -12,6 +12,14 @@ layout: default_with_menu
 
 <main class = "book-grid">
     <a class="track" href="https://docs.google.com/document/d/1uuAxBhOLdW-_uN8UgUs9S6pqgpJZRLHnI7Tv-XBdjbQ/edit?usp=sharing">UP NEXT ON MY READING LIST [CLICK ME!]</a>
+    <a class="track" href="{{ site.baseurl }}{% post_url 2026-11-21-wind-up-bird %}">
+        <img src="{{ "/assets/images/books/wind-up-bird.png" | relative_url }}">
+        <span class="title"><mark>The Wind Up Bird Chronicle by Haruki Murakami</mark></span>
+    </a>
+    <a class="track" href="/assets/pdfs/clarice-lispector.pdf">
+        <img src="{{ "/assets/images/books/clarice-lispector.png" | relative_url }}">
+        <span class="title"><mark>Covert Joy by Clarice Lispector</mark></span>
+    </a>
     <a class="track" href="https://dn790007.ca.archive.org/0/items/the-wretched-of-the-earth/The%20Wretched%20Of%20The%20Earth.pdf">
         <img src="{{ "/assets/images/books/wretched.png" | relative_url }}">
         <span class="title"><mark>The Wretched of the Earth by Frantz Fanon</mark></span>
