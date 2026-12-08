@@ -87,22 +87,37 @@ send me an email at Lim.Hannah0228[at]gmail.com to request a zine. I will mail y
 <br><br>
 
 <h2 class = "section-header">Plain Text Index</h2>
-- [OCT 2024] <a href="{{ "/assets/pdfs/zines/Issue 1.pdf" | relative_url }}">Issue 1: Goodbye Seattle</a>
-- [FEB 2025] <a href="{{ "/assets/pdfs/zines/Issue 2.pdf" | relative_url }}">Issue 2: To Be a Hatchling Again</a>
-- [JUN 2025] <a href="{{ "/assets/pdfs/zines/Issue 3.pdf" | relative_url }}">Issue 3: Good, Simple and Honest</a> 
-- [AUG 2025] <a href="{{ "/assets/pdfs/zines/Issue 4.pdf" | relative_url }}">Issue 4: Threat of Desire</a> 
-- [NOV 2025] <a href="{{ "/assets/pdfs/zines/Billionaires zine.pdf" | relative_url }}">Billionaires Hate NY: An 8 Ball Community Zine</a> 
-- [DEC 2025] <a href="{{ "/assets/pdfs/zines/Bread-and-Circuses.pdf" | relative_url }}">Plenty of Circuses but No More Bread: An NYC Food Security Zine</a> 
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/Issue 5.pdf" | relative_url }}">Issue 5: Love Poems in the Age of ICE</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/Lovers-haters-zine.pdf" | relative_url }}">Lovers/Haters: An 8 Ball Community Zine</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/NycIceWatch.png" | relative_url }}">NYC ICE Watch Guide</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/KYR-English.pdf" | relative_url }}"> (ENGLISH) Know Your Rights with ICE - NYC Mayor's Office of Immigrant rights</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/KYR-Spanish.pdf" | relative_url }}">(ESPAÑOL) Conozca sus derechos ante ICE - NYC Oficina de la Alcaldía para Asuntos del Inmigrante</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/KYR-French.pdf" | relative_url }}">(FRANÇAIS) Connaissez vos droits avec ICE - NYC Bureau de la mairie pour les affaires de l’immigrant</a>
-- [FEB 2026] <a href="{{ "/assets/pdfs/zines/KYR-Chinese.pdf" | relative_url }}">(中文) 了解当您⾯对 ICE 时的权利 - NYC 市⻓移⺠事务办公室</a>
-- [JUL 2026] <a href="{{ "/assets/pdfs/zines/AntififaZine.pdf" | relative_url }}">8 Ball Community is: ANTIFIFA</a>
-- [SEP 2026] <a href="{{ "/assets/pdfs/zines/Issue 6.pdf" | relative_url }}">Issue 6: On Sedition</a>
-- [NOV 2026] <a href="{{ "/assets/pdfs/zines/why-havent-you.pdf" | relative_url }}">Why Haven't You Killed Yourself</a>
+<mark>OCT 2024 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 1.pdf" | relative_url }}"> Issue 1: Goodbye Seattle</a>
+
+<mark>FEB 2025 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 2.pdf" | relative_url }}"> Issue 2: To Be a Hatchling Again</a>
+
+<mark>JUN 2025 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 3.pdf" | relative_url }}"> Issue 3: Good, Simple and Honest</a> 
+
+<mark>AUG 2025 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 4.pdf" | relative_url }}"> Issue 4: Threat of Desire</a> 
+
+<mark>NOV 2025 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Billionaires zine.pdf" | relative_url }}"> Billionaires Hate NY: An 8 Ball Community Zine</a> 
+
+<mark>DEC 2025 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Bread-and-Circuses.pdf" | relative_url }}"> Plenty of Circuses but No More Bread: An NYC Food Security Zine</a> 
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 5.pdf" | relative_url }}"> Issue 5: Love Poems in the Age of ICE</a>
+
+<mark>FEB 2026 </mark>&nbsp; <a href="{{ "/assets/pdfs/zines/Lovers-haters-zine.pdf" | relative_url }}"> Lovers/Haters: An 8 Ball Community Zine</a>
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/NycIceWatch.png" | relative_url }}"> NYC ICE Watch Guide</a>
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/KYR-English.pdf" | relative_url }}"> (ENGLISH) Know Your Rights with ICE - NYC Mayor's Office of Immigrant rights</a>
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/KYR-Spanish.pdf" | relative_url }}"> (ESPAÑOL) Conozca sus derechos ante ICE - NYC Oficina de la Alcaldía para Asuntos del Inmigrante</a>
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/KYR-French.pdf" | relative_url }}"> (FRANÇAIS) Connaissez vos droits avec ICE - NYC Bureau de la mairie pour les affaires de l’immigrant</a>
+
+<mark>FEB 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/KYR-Chinese.pdf" | relative_url }}"> (中文) 了解当您⾯对 ICE 时的权利 - NYC 市⻓移⺠事务办公室</a>
+
+<mark>JUL 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/AntififaZine.pdf" | relative_url }}"> 8 Ball Community is: ANTIFIFA</a>
+
+<mark>SEP 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/Issue 6.pdf" | relative_url }}"> Issue 6: On Sedition</a>
+
+<mark>NOV 2026 </mark> &nbsp; <a href="{{ "/assets/pdfs/zines/why-havent-you.pdf" | relative_url }}"> Why Haven't You Killed Yourself</a>
 
 
 
